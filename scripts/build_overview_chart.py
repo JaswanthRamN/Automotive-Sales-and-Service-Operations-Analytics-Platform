@@ -63,11 +63,11 @@ ax[0, 1].grid(axis="x", color=GRID, linewidth=0.8)
 edges = list(range(0, 241, 30))
 names = [f"{lo+1 if lo else 0}-{lo+30}" for lo in edges[:-1]]
 aging = pd.cut(inv.days_in_inventory, bins=[-1] + edges[1:], labels=names).value_counts().reindex(names)
-colors = [BLUE_L if lo < 120 else ORANGE for lo in edges[:-1]]
+colors = [BLUE_L if lo < 90 else ORANGE for lo in edges[:-1]]
 ax[1, 0].bar(names, aging.values, color=colors)
 ax[1, 0].set_xlabel("Days in inventory")
 ax[1, 0].set_ylabel("Vehicles")
-style(ax[1, 0], "Inventory aging (orange = over 120 days)")
+style(ax[1, 0], "Inventory aging (orange = slow-moving, over 90 days)")
 
 # 4. Service revenue mix by payer type
 o = orders.assign(y=pd.to_datetime(orders.opened_at).dt.year)

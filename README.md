@@ -17,6 +17,16 @@ business savings.
 
 Built from the project's synthetic data (`scripts/generate_data.py`): 15,500 vehicle sales, 4,500 inventory units, 15,500 service orders across 8 dealerships. Regenerate with `python scripts/build_overview_chart.py` (needs matplotlib).
 
+## Key findings
+
+From the project's synthetic data (seeded generator; illustrative, not a real dealer group):
+
+- **SUVs carry the business.** They bring in 46% of vehicle sales revenue; SUVs, sedans and trucks together make up 87%.
+- **Margins are thin and uniform.** Vehicle gross margin is 14.0% across body types, with discounts averaging 4.5% of list price. Discount control is the main lever on vehicle profit.
+- **No single store is the problem.** Gross profit by dealership spans only $11.1M (Chicago) to $12.2M (Denver), under a 10% spread, so improvements need to be network-wide.
+- **Inventory is the biggest cash risk.** 62% of units are slow-moving (over 90 days in stock), tying up carrying cost.
+- **Service is the growth engine but misses promises.** Service revenue more than doubled from $3.9M (2022) to $8.6M (2025), 73% of it customer-pay, yet only 42% of repair orders finish by the promised time.
+
 ## Current acceptance status
 
 Final review: October 9, 2026. See [the validation record](docs/final_review.md).
