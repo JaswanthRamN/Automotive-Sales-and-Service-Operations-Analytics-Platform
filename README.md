@@ -1,5 +1,7 @@
 # Automotive Sales & Service Operations Analytics Platform
 
+[![Tests](https://github.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/JaswanthRamN/Automotive-Sales-and-Service-Operations-Analytics-Platform/actions/workflows/ci.yml)
+
 A reproducible automotive analytics portfolio project: synthetic relational data,
 Pandas profiling and cleaning, PostgreSQL dimensional storage, Airflow ETL,
 read-only FastAPI endpoints and a three-page Power BI report project.
