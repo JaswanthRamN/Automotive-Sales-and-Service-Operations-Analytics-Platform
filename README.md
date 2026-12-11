@@ -9,6 +9,12 @@ Airflow 3.3.2, Docker Compose, Power BI, DAX, Power Query and pytest.
 Data is synthetic; this project does not claim a production deployment or real
 business savings.
 
+## Overview
+
+![Automotive operations overview](docs/images/operations-overview.png)
+
+Built from the project's synthetic data (`scripts/generate_data.py`): 15,500 vehicle sales, 4,500 inventory units, 15,500 service orders across 8 dealerships. Regenerate with `python scripts/build_overview_chart.py` (needs matplotlib).
+
 ## Current acceptance status
 
 Final review: October 9, 2026. See [the validation record](docs/final_review.md).
